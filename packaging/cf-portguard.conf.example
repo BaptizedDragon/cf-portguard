@@ -1,0 +1,6 @@
+# Protect the HTTPS origin and application ports.
+ports = 443,16001,16002
+
+# Optional networks that may connect directly to protected ports.
+# trusted_cidr = 203.0.113.10/32
+# trusted_cidr = 2001:db8::10/128

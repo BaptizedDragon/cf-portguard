@@ -1,0 +1,12 @@
+[Unit]
+Description=Periodically refresh Cloudflare origin networks
+
+[Timer]
+OnActiveSec=2min
+OnUnitActiveSec=6h
+RandomizedDelaySec=30min
+Persistent=true
+Unit=cf-portguard.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,7 @@
+.{
+    .name = .cf_portguard,
+    .version = "0.1.0",
+    .fingerprint = 0xaf7be2ef06b070a0,
+    .minimum_zig_version = "0.16.0",
+    .paths = .{ "build.zig", "build.zig.zon", "Makefile", "src", "packaging", "README.md", "LICENSE", "architecture.md", "design.md", "AGENTS.md" },
+}
